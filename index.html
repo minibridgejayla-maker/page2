@@ -1,13 +1,46 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
-
 <head>
-    <meta charset="utf-8" />
-    <title>萬聖節吃角子老虎機 🎃</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>聖誕五子棋</title>
+  <link rel="stylesheet" href="css/style.css" />
 </head>
-
 <body>
-   <h1>萬聖節吃角子老虎機 🎃</h1>
-</body>
+  <main class="container">
+    <header>
+      <h1>聖誕快樂 — 五子棋</h1>
+      <div class="controls">
+    <button id="btnToggleMusic">關閉音樂</button>
+    <button id="btnToggleAI">人機對戰：關</button>
+        <label>音量 <input type="range" id="volume" min="0" max="1" step="0.01" value="0.5"></label>
+        <button id="btnReset">重新開始</button>
+      </div>
+    </header>
 
+    <section class="board-area">
+      <canvas id="board" width="600" height="600" aria-label="五子棋棋盤"></canvas>
+      <div id="status">輪到：<span id="turn">黑</span></div>
+    </section>
+
+    <!-- 背景音：優先載入本地 assets/jingle.mp3；若未提供，程式會使用合成器備援 -->
+    <audio id="bgAudio" loop preload="auto">
+      <source src="assets/jingle.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+
+    <footer>
+      <p>使用鍵盤方向鍵或點擊棋盤下棋。 🎄</p>
+    </footer>
+  </main>
+
+  <script src="js/gomoku.js"></script>
+  <div class="decorations" aria-hidden="true">
+    <img class="santa float" src="assets/santa.svg" alt="聖誕老人">
+    <img class="tree float" src="assets/tree.svg" alt="聖誕樹">
+    <img class="ornament float" src="assets/ornament.svg" alt="吊飾">
+  </div>
+  <!-- 雪花容器 -->
+  <div id="snow-container" aria-hidden="true"></div>
+</body>
 </html>
