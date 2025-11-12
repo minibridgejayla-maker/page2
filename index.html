@@ -1,46 +1,13 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>聖誕五子棋</title>
-  <link rel="stylesheet" href="css/style.css" />
-</head>
-<body>
-  <main class="container">
-    <header>
-      <h1>聖誕快樂 — 五子棋</h1>
-      <div class="controls">
-    <button id="btnToggleMusic">關閉音樂</button>
-    <button id="btnToggleAI">人機對戰：關</button>
-        <label>音量 <input type="range" id="volume" min="0" max="1" step="0.01" value="0.5"></label>
-        <button id="btnReset">重新開始</button>
-      </div>
-    </header>
+<html>
+<body style="background-color:lightpink;">
 
-    <section class="board-area">
-      <canvas id="board" width="600" height="600" aria-label="五子棋棋盤"></canvas>
-      <div id="status">輪到：<span id="turn">黑</span></div>
-    </section>
+<h1 style="color:white;font-size:300%;">15日瑞士之旅</h1>
+<p style="color:lightseagreen;font-size:100%;">前進德國、瑞士美麗的中西歐，拜訪終年白雪山頭的少女峰、馬特洪峰，在阿爾卑斯山城小鎮、眼見是無盡綠意盎然的鄉間。</p>
 
-    <!-- 背景音：優先載入本地 assets/jingle.mp3；若未提供，程式會使用合成器備援 -->
-    <audio id="bgAudio" loop preload="auto">
-      <source src="assets/jingle.mp3" type="audio/mpeg">
-      Your browser does not support the audio element.
-    </audio>
+<img src="https://hips.hearstapps.com/hmg-prod/images/圖1-klook與瑞士國家旅遊局攜手推出精選優惠-包括瑞士通行證最高71折-1665561261.jpeg?crop=1xw:1xh;center,top" width="500" height="600">
+<a href="https://www.travel4u.com.tw/group/product/FRA10251218A/;" style="color:lightcoral;font-size:100%;">山富旅遊</a>
 
-    <footer>
-      <p>使用鍵盤方向鍵或點擊棋盤下棋。 🎄</p>
-    </footer>
-  </main>
-
-  <script src="js/gomoku.js"></script>
-  <div class="decorations" aria-hidden="true">
-    <img class="santa float" src="assets/santa.svg" alt="聖誕老人">
-    <img class="tree float" src="assets/tree.svg" alt="聖誕樹">
-    <img class="ornament float" src="assets/ornament.svg" alt="吊飾">
-  </div>
-  <!-- 雪花容器 -->
-  <div id="snow-container" aria-hidden="true"></div>
 </body>
 </html>
+
